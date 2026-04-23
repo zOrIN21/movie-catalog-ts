@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>movie-catalog-ts</title>
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="title">Movie Catalog</h1>
+
+      <form class="search-form">
+        <input
+          class="search-input"
+          type="text"
+          placeholder="Введите название фильма"
+        />
+        <button class="search-button" type="submit">Искать</button>
+      </form>
+
+      <!-- Фильтры -->
+      <div class="filters">
+        <select id="type-filter" class="type-filter">
+          <option value="">Все типы</option>
+          <option value="movie">Только фильмы</option>
+          <option value="series">Только сериалы</option>
+          <option value="episode">Только эпизоды</option>
+        </select>
+
+        <input
+          id="year-filter"
+          class="year-filter"
+          type="number"
+          min="1900"
+          max="2099"
+          placeholder="Год"
+        />
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="status" id="status"></div>
+      <p id="error" class="error"></p>
+
+      <section id="details" class="details details--hidden"></section>
+      
+      <div class="movies" id="movies"></div>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
