@@ -51,4 +51,6 @@ npm run build
 
 ## Демо
 
-Ссылка на GitHub Pages: (добавьте после деплоя)
+Ссылка на GitHub Pages: 
+
+https://zorin21.github.io/movie-catalog-ts/
